@@ -1,4 +1,6 @@
 # securite-mobile-lab6x
+> Réalisé par : **Yassir Kadouari**
+
 ## LAB 6 : Analyse statique d'un APK avec MobSF
 
 > **Note :** Contrairement aux instructions initiales du TP, cette analyse a été réalisée sur ma machine locale sous **Fedora Linux**, en utilisant **Docker** pour faire tourner MobSF, sans avoir recours à la VM Mobexler.
