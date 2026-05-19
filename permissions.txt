@@ -1,0 +1,3 @@
+Permissions dangereuses :
+------------------------
+L'application ne demande aucune permission (vide).

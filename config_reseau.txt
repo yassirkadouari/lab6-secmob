@@ -1,0 +1,4 @@
+Configuration réseau :
+-------------------
+usesCleartextTraffic : true (par défaut sur les anciens SDK ou si non spécifié)
+networkSecurityConfig : présent

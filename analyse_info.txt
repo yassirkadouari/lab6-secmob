@@ -1,0 +1,10 @@
+Date d'analyse : 2026-05-19 18:19:54
+Analyste : [Votre nom]
+VM Mobexler version : Fedora locale + Docker MobSF
+APK analysé : app-debug.apk
+441eb7b10ba335ba4026f0ef3d63730a1706bd7fd6d2c63ba472b85bf499d77f
+Début d'analyse : 2026-05-19 18:19:54
+Fin d'analyse : 2026-05-19 18:19:54
+Score de sécurité : N/A/100
+MobSF version : v4.5.0
+Rapport exporté : MobSF_Report_20260519.pdf

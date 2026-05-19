@@ -1,0 +1,6 @@
+File Name: app-debug.apk
+Size: 0.05MB
+Package Name: com.example.alockwood.activitytransition
+Main Activity: com.example.alockwood.activitytransition.FirstActivity
+Min SDK: 21 | Target SDK: 21
+Android Version: 1.0 | Version Code: 1

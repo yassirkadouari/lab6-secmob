@@ -1,0 +1,11 @@
+Corrélation MASVS :
+-----------------
+Vulnérabilité : SDK cible obsolète
+Référence MASVS : MSTG-PLATFORM-1
+Description : L'application doit utiliser une API cible récente.
+Preuve : Target SDK = 21
+Impact : Vulnérabilités du système d'exploitation exploitables.
+
+Tests MASTG complémentaires :
+---------------------------
+- Test d'obsolescence (MASTG-TEST-0001)

@@ -1,0 +1,5 @@
+Top vulnérabilités :
+------------------
+1. SDK obsolète (Target SDK 21)
+   - Sévérité : Moyenne
+   - Impact : Privation des nouvelles sécurités Android.
